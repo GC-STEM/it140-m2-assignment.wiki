@@ -1,104 +1,48 @@
 # Assignment Problems and Support
 
-Programming assignments can involve several systems at once: your repository, VS Code, Python, Git, GitHub, D2L Brightspace, and course feedback tools.
+Different questions belong in different places. Choosing the right channel helps you get a useful answer without exposing graded work or private information.
 
-When something goes wrong, first identify **what you were trying to do**, **what you expected**, and **what actually happened**.
+## First: Check the Current Instructions
 
-You do not need to know the cause before asking for help.
+Before posting a question:
 
-## First: Identify the Type of Problem
+1. Read the top-level repository README.
+2. Read the README for the Part or SDLC phase you are working on.
+3. Check this wiki for a related explanation.
+4. Search existing GitHub Issues and Discussions.
 
-Use this table to choose where to start.
-
-| Problem | Start Here |
-| --- | --- |
-| Assignment requirement, rubric, due date, grading, accommodation, or feedback | Your instructor in D2L Brightspace |
-| Cannot find or understand a provided Module Two file | Current repository README and this wiki |
-| `name_age.py` does not run or gives wrong output | Construct/Test README and [[Testing and Debugging]] |
-| Provided automated test reports a failure | Test README and SRS |
-| Provided repository file, link, or tool appears broken | Module Two GitHub Issues |
-| Question about using the Module Two repository | Module Two GitHub Discussions |
-| Git/GitHub workflow problem | Top-level assignment README and [[Git and GitHub During the Assignment]] |
-| Course IDE setup/configuration problem | Module One Setup Problems and Support |
-| D2L Brightspace submission problem | D2L instructions and your instructor |
-
-## I Cannot Find a File
-
-Start with the complete path given in the instructions.
-
-For example:
-
-`Part-A/src/name_age.py`
-
-means:
-
-1. Open `Part-A`.
-2. Open `src`.
-3. Open `name_age.py`.
-
-Do not search only by the filename when several folders contain similarly named files such as `README.md`.
-
-The top-level repository structure is shown in:
+Top-level README:
 
 https://github.com/GC-STEM/it140-m2-assignment
 
-If a provided file is actually missing from a fresh repository created from the current course template, report that as a technical repository problem.
+## My Program Does Not Run
 
-## I Am Not Sure Which File to Edit
+Start with the exact Python error message.
 
-For Module Two, student work is limited to:
+Then:
 
-- `Part-A/name_age_sdw.md`
-- `Part-A/src/name_age.py`
-- `Part-B/ide_features.md`
+1. Identify the file and line Python reports.
+2. Check the most recent code you changed.
+3. Compare that code with the Construct README and provided pseudocode.
+4. Correct one problem at a time.
+5. Run the program again.
 
-The top-level README explains which of those files are working files and which are deliverables.
-
-Leave provided READMEs, requirements, designs, diagrams, pseudocode, and test files unchanged unless the current instructions explicitly tell you otherwise.
-
-See [[Understanding the Assignment Documents]].
-
-## My Program Will Not Run
-
-Return to the Construct instructions:
-
-https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/src/README.md
-
-Check:
-
-- Did you change only the lines the instructions allow you to change?
-- Is code inside `main()` still indented correctly?
-- Do quotation marks match?
-- Do parentheses match?
-- Are names spelled consistently?
-- Did you remove or damage any provided structure?
-- Does VS Code show a useful message in the Problems panel?
-- What does the Python error message say?
-
-Correct one problem at a time.
+Do not rewrite course-provided structures that the assignment does not ask you to change.
 
 See [[Testing and Debugging]].
 
-## My Program Runs but the Output Is Wrong
+## My Program Runs but the Result Is Wrong
 
-A program that runs is not necessarily a correct program.
-
-Compare your result with:
-
-1. The SRS requirement
-2. The expected output format
-3. The provided design
-4. The related acceptance test case
-
-SRS:
+Return to the SRS acceptance cases:
 
 https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/analysis/name_age_srs.md
 
-Do not change the requirement to match your current output.
+Compare:
 
-Trace the behavior:
-
-> **Requirement → Design → Code → Test**
+- The input you used
+- The expected result
+- The actual result
+- The requirement being checked
 
 Then correct the code that implements that behavior.
 
@@ -108,20 +52,38 @@ Use the Test README:
 
 https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/tests/README.md
 
-If the result is `FAIL`:
+If a local test fails:
 
 - Identify which test failed.
 - Read the corresponding acceptance case in the SRS.
 - Correct `name_age.py`.
 - Do not edit `test_name_age.py` to force a pass.
 
-If the result is `ERROR`:
-
-- Follow the Test README's environment and file-location checks.
-- Confirm the provided files remain in their original locations.
-- Confirm you did not modify the test file.
-
 The local tests are optional and supplement the course feedback process.
+
+## The GitHub Actions Python Program Check Failed
+
+A push that changes `name_age.py` can run:
+
+> **IT 140 Checks → Python program check**
+
+If the check reports a **Python syntax failure**:
+
+1. Open the reported file and line.
+2. Correct the syntax problem.
+3. Run the program locally again.
+4. Commit and push the correction.
+
+If an **acceptance test fails**:
+
+1. Identify the failed case.
+2. Compare it with the SRS.
+3. Correct `name_age.py`, not the provided test.
+4. Test locally and push the correction.
+
+If the workflow itself appears broken because of a missing course file, GitHub Actions configuration error, or another problem in the provided repository, report that as a technical repository Issue.
+
+A failed or green Actions check is **not a grade** and does not submit the assignment.
 
 ## VS Code Shows an Error or Warning
 
@@ -136,9 +98,9 @@ Ask:
 5. Does the program actually run?
 6. What do the assignment requirements say?
 
-Some provided source structure uses concepts you have not studied yet.
+Some provided source structure uses concepts you have not studied yet. Do not rewrite unfamiliar course-provided code simply because it looks advanced.
 
-Do not rewrite unfamiliar course-provided code simply because it looks advanced.
+If expected extensions or workspace settings are unavailable, also check whether VS Code opened the repository in **Restricted Mode**. See [[Working in Your Course IDE]].
 
 ## Git or GitHub Is Not Working
 
@@ -149,36 +111,42 @@ https://github.com/GC-STEM/it140-m2-assignment
 Common questions include:
 
 - Am I signed into the correct GitHub account?
-- Am I in the correct local repository?
+- Am I in the local clone of my personal repository?
 - Does `git status` show my expected changes?
 - Did the commit succeed?
 - Did the push succeed?
 - Am I looking at my personal repository rather than the public course template?
+- Did I accidentally use Fork or Use this template instead of the supported README workflow?
 
 See [[Git and GitHub During the Assignment]] for the concepts behind the workflow.
 
-## My Repository Is Missing or Damaged
+## My Repository Is Missing, Already Exists, or Is Damaged
 
-Do not immediately delete your folders or GitHub repository.
+Do not immediately delete your local folders or GitHub repository.
 
-The assignment README provides recovery options that preserve the existing copy before creating or cloning another one.
+The current assignment README provides recovery and existing-repository options under **Get Help and Support**:
 
-Use:
+https://github.com/GC-STEM/it140-m2-assignment#get-help-and-support
 
-https://github.com/GC-STEM/it140-m2-assignment#reset-your-assignment-repository
+Use the situation that matches what you see. The recovery workflow is designed to preserve existing work before replacing or recreating anything.
 
-Choose the option that matches the situation:
+If you are unsure which copy contains your latest work, stop before deleting, renaming, resetting, or force-pushing anything and ask for help.
 
-- Restore a good personal GitHub copy to the local computer
-- Start over from the original course template
+## I Switched Devices and Git Reports a Conflict or Diverged History
 
-If you are unsure which copy contains your latest work, stop before deleting anything and ask for help.
+Stop making changes on both devices.
+
+Do not try random merge, reset, rebase, or force-push commands.
+
+The assignment recommends one device because it is the simplest workflow. If you use more than one device, the same personal repository must be synchronized before and after each switch.
+
+See [[Git and GitHub During the Assignment]] and the current root README.
 
 ## My Course IDE Is Not Working
 
 Module Two assumes that you completed the Module One Setup Tasks.
 
-If the problem is with the environment itself rather than the assignment files, use the setup support resources:
+If the problem is with the environment itself rather than the assignment files, use:
 
 https://github.com/GC-STEM/it140-m1-setup-tasks/wiki/Setup-Problems-and-Support
 
@@ -187,7 +155,7 @@ Examples include:
 - VS Code will not start
 - Python is unavailable
 - Git or GitHub CLI is missing
-- A course extension is missing
+- A course extension is missing across course repositories
 - The CVD is not configured
 - A local course IDE no longer verifies correctly
 
@@ -197,12 +165,12 @@ If a supported local environment is blocking your coursework, the CVD remains th
 
 Use the sources in this order:
 
-1. **Module Two Assignment Guidelines and Rubric in D2L Brightspace** — official assignment requirements, grading, and submission.
-2. **Top-level Module Two repository README** — repository setup and workflow.
-3. **Part A or Part B README** — step-by-step activity guidance.
-4. **Phase README** — Analyze, Design, Construct, or Test instructions.
-5. **SRS/SDD/SDW and other provided artifacts** — technical details for the current phase.
-6. **Wiki** — supplemental explanation.
+1. **Module Two Assignment Guidelines and Rubric in D2L Brightspace** — official assignment requirements, grading, and submission
+2. **Top-level Module Two repository README** — repository setup, saving, Actions feedback, and submission workflow
+3. **Part A or Part B README** — step-by-step activity guidance
+4. **Phase README** — Analyze, Design, Construct, or Test instructions
+5. **SRS/SDD/SDW and other provided artifacts** — technical details for the current phase
+6. **Wiki** — supplemental explanation
 
 If two sources appear to conflict, do not guess which requirement to follow. Contact your instructor and identify the conflicting sections.
 
@@ -210,7 +178,7 @@ If two sources appear to conflict, do not guess which requirement to follow. Con
 
 Contact your instructor through D2L Brightspace.
 
-GitHub Issues and Discussions are not the grading system.
+GitHub Issues, Discussions, and Actions are not the grading system.
 
 Questions about the following belong with your instructor:
 
@@ -240,7 +208,7 @@ Do not post your complete graded solution.
 
 ## Report a Technical Repository Problem
 
-Use Module Two [GitHub Issues](https://github.com/GC-STEM/it140-m2-assignment/issues) for problems with provided course materials or tools.
+Use Module Two [GitHub Issues](https://github.com/GC-STEM/it140-m2-assignment/issues) for problems with provided course materials or repository tools.
 
 Useful examples include:
 
@@ -249,7 +217,8 @@ Useful examples include:
 - Incorrect repository path
 - Starter file problem
 - Provided test problem
-- Course tool behavior that prevents following the instructions
+- GitHub Actions/workflow problem
+- Course-provided command that fails in a supported environment
 
 Before reporting, collect:
 
@@ -259,13 +228,13 @@ Before reporting, collect:
 - Exact command, if applicable
 - What you expected
 - What happened
-- Complete error message
+- Complete error message or Actions summary
 - Troubleshooting already attempted
 - Screenshot when useful
 
 ## Protect Your Private Information
 
-Before posting a screenshot, command output, error message, or log, check it for private information.
+Before posting a screenshot, command output, error message, log, or Actions output, check it for private information.
 
 Do not post:
 
@@ -296,7 +265,7 @@ Do not ask an AI tool to replace work the assignment specifically requires you t
 
 If AI assistance contributes to your submitted work, follow the current assignment and SNHU acknowledgement and citation guidance.
 
-See [Sources, Citations, and AI Use](https://github.com/GC-STEM/it140-m2-assignment/wiki/Sources-Citations-and-AI-Use).
+See [[Sources, Citations, and AI Use]].
 
 ## Support Links
 

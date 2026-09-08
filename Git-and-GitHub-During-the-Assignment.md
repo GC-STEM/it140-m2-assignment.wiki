@@ -4,8 +4,7 @@ Module Two uses Git and GitHub to help you manage and back up your assignment wo
 
 You completed the initial GitHub and course IDE setup in Module One. During Module Two, you begin using those tools as part of a programming workflow.
 
-> **Use the top-level assignment README for the exact commands.**
-> This page explains what the commands and systems are doing.
+> **Use the top-level assignment README for the exact commands.** This page explains what the commands and systems are doing.
 
 Assignment README:
 
@@ -15,40 +14,63 @@ https://github.com/GC-STEM/it140-m2-assignment
 
 **Git** is the version-control system installed in your course IDE.
 
-Git records changes to project files in a local **repository**.
+Git records changes to project files in a local repository.
 
-**GitHub** is the web service that stores a remote copy of a Git repository and provides repository tools such as Issues and Discussions.
+**GitHub** is the web service that stores a remote copy of a Git repository and provides repository tools such as Actions, Issues, and Discussions.
 
 During this assignment:
 
-- You edit files on your CVD or local computer.
+- You edit files in the local clone on your CVD or supported local computer.
 - Git can record versions of those files.
 - GitHub can store the commits you push.
+- GitHub Actions can provide automated technical feedback.
 - D2L Brightspace remains the assignment submission and grading system.
 
 For the course-wide introduction to Git and GitHub, see:
 
 https://github.com/GC-STEM/it140-m1-setup-tasks/wiki/GitHub-in-IT-140
 
-## The Course Template and Your Personal Repository
+## The Course Template, Personal Repository, and Local Clone
 
 The public course repository is:
 
 `GC-STEM/it140-m2-assignment`
 
-It is a **template repository** containing the starting assignment files.
+It is the **public course template** containing the starting assignment files.
 
-The assignment README guides you through creating your own personal private repository from that template.
+The assignment README guides you through creating your own personal private repository from that course template.
 
-That gives you:
+That gives you three related copies:
 
-1. The original course template on GitHub
-2. Your personal assignment repository on GitHub
-3. A local clone of your personal repository on the CVD or your supported computer
+1. **Public course repository on GitHub** — the course-provided starting point
+2. **Your personal private GitHub repository** — stores commits you push
+3. **A local clone of your personal repository** — normally `~/Repos/it140-m2-assignment`, where you work in VS Code
 
 You normally do your work in the **local clone of your personal repository**.
 
 Do not edit the public course template.
+
+## Do Not Fork or Use This Template
+
+GitHub may display **Fork** and **Use this template** controls on the public course repository.
+
+For this assignment:
+
+> **Do not select Fork or Use this template.**
+
+The root README contains the supported setup workflow. Using a different GitHub creation path can interfere with later commands, troubleshooting, or automated checks.
+
+## Create Your Personal Repository Only Once
+
+You create the personal `it140-m2-assignment` repository only once.
+
+When you return later:
+
+- If the local clone exists on the device, open it.
+- If your personal GitHub repository exists but the device does not have a local clone, clone the **existing personal repository**.
+- Do not create a new repository from the public course template simply because you changed devices.
+
+The root README contains current recovery and existing-repository guidance.
 
 ## Save Versus Commit Versus Push
 
@@ -56,13 +78,7 @@ These actions are related, but they are not the same.
 
 ### Save
 
-Saving writes your current edits to the file on the computer where you are working.
-
-For example:
-
-- You change `name_age.py`.
-- You save the file in VS Code.
-- The local file now contains your new code.
+Saving writes your current edits to the file on the device where you are working.
 
 A saved file is not automatically backed up to GitHub.
 
@@ -72,186 +88,105 @@ A **commit** records selected changes in the local Git repository.
 
 A commit creates a point in the project's version history.
 
-The assignment README provides commands that stage only the student working and deliverable files and then create a commit.
+The assignment README identifies the student-editable files that should be staged and committed.
 
 ### Push
 
 A **push** sends local commits to the GitHub repository connected to your clone.
 
-After a successful push, GitHub contains those committed changes.
+After a successful push, your personal GitHub repository contains those committed changes.
 
 A useful model is:
 
 > **Edit → Save → Commit → Push**
 
-## GitHub Push Is Not Assignment Submission
-
-Pushing work to GitHub gives you an online copy of your repository history.
-
-It does **not** submit the assignment for grading.
-
-The assignment workflow is:
-
-> **Develop in your repository → back up with GitHub → submit required deliverables in D2L Brightspace**
-
-Always use the current Module Two Assignment Guidelines and Rubric in D2L to determine:
-
-- Which files to submit
-- Required file formats
-- Submission location
-- Grading criteria
-- Due dates
-
 ## `git status`
 
-The assignment uses:
+The root README uses `git status` throughout the workflow.
 
-```text
-git status
-```
-
-This command reports the state of files in the local Git repository.
-
-It can help you see whether files are:
+`git status` helps you see whether files are:
 
 - Modified
 - Staged for a commit
 - Untracked
 - Already committed
+- Ahead of or behind the remote repository
 
-Reading `git status` before and after a commit is a useful way to understand what Git is about to record.
+Read the output before running more Git commands.
 
-## `git add`
+## GitHub Push Is Not Assignment Submission
 
-The assignment README uses `git add` with specific assignment file paths.
+Pushing work to GitHub gives you an online copy of your repository history and can start automated checks.
 
-This stages the named changes for the next commit.
+It does **not** submit the assignment for grading.
 
-Staging lets you choose what will be included in a commit.
+The assignment workflow is:
 
-For Module Two, use the exact command in the current README instead of running broader commands that may stage course-managed files you did not intend to change.
+> **Develop locally → save history and backup with Git/GitHub → review feedback → submit the required files in D2L Brightspace**
 
-## `git commit`
+Always use the current Module Two Assignment Guidelines and Rubric and the root README to determine what must be submitted.
 
-A commit records the staged changes in local version history.
+## GitHub Actions After a Push
 
-The commit message briefly describes the purpose of that saved point.
+If `name_age.py` changed, a push can start:
 
-The assignment README supplies an appropriate example commit command.
+> **IT 140 Checks → Python program check**
 
-If Git reports that there is nothing to commit, that usually means Git does not see new local changes that need a new commit.
+That check can provide feedback about Python syntax, the provided acceptance tests, and basic code style.
 
-## `git push`
+A green check is **not a grade** and **not a Brightspace submission**.
 
-A push sends commits from your local repository to your personal GitHub repository.
+See [[Testing and Debugging]] for how to interpret this feedback.
 
-After pushing, you can open your personal repository on GitHub and confirm that the latest committed work appears there.
+## Working on More Than One Device
 
-This gives you another copy of your work if the local environment later has a problem.
+Using one device for the assignment is the simplest and safest approach.
 
-## Why Commit Periodically?
+If you must switch devices, the important rule is:
 
-You do not need a new commit after every line of code.
+> **Synchronize the same personal repository before and after the switch.**
 
-Useful checkpoints include moments when:
+Before leaving the first device, save, commit, and push current work.
 
-- You completed an SDLC phase
-- The program runs after a meaningful change
-- You completed the Part A program
-- You completed the Part B reflection
-- You are stopping work for the day
+On the other device, use the existing personal repository and synchronize from GitHub before editing.
 
-Periodic commits create useful recovery points without interrupting every small edit.
+If Git reports that a pull or push cannot be fast-forwarded, histories have diverged, or a merge is required, **stop making changes on both devices and get help**. Do not try random merge, reset, or force-push commands.
 
-## Returning to the Assignment Later
+The exact tested commands remain in the root README.
 
-You create your personal assignment repository once.
+## Keep Your Personal Repository Private
 
-When you return on the same environment, open the existing local repository and continue working.
+The supported setup workflow creates your assignment repository as **private**.
 
-Do **not** create another repository from the course template every time you work.
+Keep graded work private unless current course policy or your instructor explicitly directs otherwise.
 
-If you move to another computer that does not have your personal repository, the assignment README provides the command for cloning your existing personal repository.
+Do not post a complete graded solution in public Issues or Discussions.
 
-Use the current README rather than creating a second personal assignment repository with the same purpose.
+## If Your Repository Already Exists or Is Damaged
 
-## If Local Files Are Damaged
+Do not immediately delete your local folder or GitHub repository.
 
-The assignment README contains recovery procedures.
+The current root README contains recovery guidance under **Get Help and Support**, including situations where:
 
-One option preserves the current local folder and clones a fresh copy of the personal repository you previously pushed to GitHub.
+- Your personal repository and local clone already exist
+- Your personal GitHub repository exists but the current device has no local clone
+- The local copy is damaged or confusing
+- You intentionally want to start over while preserving existing work
 
-This is useful when:
+Use the current section here rather than an old bookmarked recovery anchor:
 
-- The GitHub copy is good.
-- The local copy has become damaged or confusing.
+https://github.com/GC-STEM/it140-m2-assignment#get-help-and-support
 
-Because recovery changes folders and repositories, follow the exact current procedure rather than improvising commands.
+If you are unsure which copy contains your newest work, stop before deleting or renaming anything and ask for help.
 
-Recovery instructions:
+## Before Submitting
 
-https://github.com/GC-STEM/it140-m2-assignment#reset-your-assignment-repository
+Before submitting in Brightspace:
 
-## If You Want to Start Over
+1. Save your files.
+2. Follow the root README's commit and push workflow.
+3. Confirm `git status` is consistent with your expected work.
+4. Review the latest GitHub Actions feedback when applicable.
+5. Submit the files identified by the current D2L instructions and repository README.
 
-The README also provides a procedure for starting over from the original course template.
-
-That process is different from simply restoring a good copy from your personal GitHub repository.
-
-Use it only when the README's description matches what you intend to do.
-
-Starting over from the template does not automatically move work that exists only in the previous repository into the new one.
-
-## Do Not Delete First
-
-If you are trying to recover work, avoid deleting your local folder or GitHub repository before you know which copy contains the work you need.
-
-The provided recovery process preserves the old copy with a backup name.
-
-Keeping the old copy first gives you a chance to recover files later if needed.
-
-## GitHub Issues and Discussions
-
-The Module Two repository provides two different communication tools.
-
-### GitHub Issues
-
-Use [GitHub Issues](https://github.com/GC-STEM/it140-m2-assignment/issues) to report a technical problem with:
-
-- Provided repository files
-- Broken links
-- Starter files
-- Test files
-- Course tooling used by the repository
-
-Do not post a complete graded solution.
-
-### GitHub Discussions
-
-Use [GitHub Discussions](https://github.com/GC-STEM/it140-m2-assignment/discussions) for repository-related questions and discussions when appropriate.
-
-Questions about grading, due dates, accommodations, or instructor feedback belong with your instructor through D2L Brightspace.
-
-## Protect Your Information
-
-Before posting terminal output, screenshots, or error messages, check them for private information.
-
-Do not post:
-
-- Passwords
-- Authentication codes
-- Recovery codes
-- Personal access tokens
-- Private contact information
-- Student identification numbers
-- Other credentials or secrets
-- Complete solutions to graded assignments
-
-If you are unsure whether something is safe to post, contact your instructor before sharing it publicly.
-
-## Where to Go Next
-
-- Exact Module Two Git commands: https://github.com/GC-STEM/it140-m2-assignment
-- General Git/GitHub background: https://github.com/GC-STEM/it140-m1-setup-tasks/wiki/GitHub-in-IT-140
-- Repository problems: [[Assignment Problems and Support]]
-- Testing help: [[Testing and Debugging]]
+GitHub provides history, backup, and feedback. The files uploaded to D2L Brightspace are what enter the grading workflow.

@@ -2,10 +2,9 @@
 
 The Module Two Assignment repository contains several kinds of software-development files.
 
-You do **not** need to edit or submit every file you see.
+You do not need to edit or submit every file you see.
 
-> **Follow the repository README files for the current instructions.**
-> If an instruction does not tell you to edit a provided file, leave that file unchanged.
+> Follow the repository README files for the current instructions. If an instruction does not tell you to edit a provided file, leave that file unchanged.
 
 Top-level assignment README:
 
@@ -13,23 +12,29 @@ https://github.com/GC-STEM/it140-m2-assignment
 
 ## Files You Work In
 
-For this assignment, student work is limited to three files:
+Student work for this assignment is limited to three files:
 
 - `Part-A/name_age_sdw.md` — Software Development Worksheet working notes
 - `Part-A/src/name_age.py` — Part A Python program
 - `Part-B/ide_features.md` — Part B IDE Features Reflection
 
-Only `name_age.py` and `ide_features.md` are assignment deliverables.
+The current repository submission workflow distinguishes them this way:
 
-The SDW is a working file that helps you complete Part A. Do not submit it unless your current D2L Brightspace instructions explicitly say otherwise.
+| File | Role | Current submission status |
+| --- | --- | --- |
+| `Part-A/src/name_age.py` | Part A Python program | **Graded** |
+| `Part-B/ide_features.md` | Part B IDE Features Reflection | **Graded** |
+| `Part-A/name_age_sdw.md` | Analysis/design working notes | **Ungraded supporting file included in the submission** |
+
+Always confirm the current D2L Brightspace Guidelines and Rubric and the root README before submitting. D2L remains authoritative for the actual assignment submission.
 
 ## Software Development Worksheet (SDW)
 
-**File:**
+File:
 
 `Part-A/name_age_sdw.md`
 
-The **Software Development Worksheet (SDW)** is where you record short notes during the Analyze and Design phases.
+The Software Development Worksheet is where you record short notes during Analyze and Design.
 
 It helps you:
 
@@ -43,17 +48,19 @@ It helps you:
 
 The SDW is meant to support your thinking. It does not need to read like a polished report.
 
+The SDW is **not graded as a separate deliverable**, but the current repository README includes it as an ungraded supporting file in the Brightspace submission.
+
 Open the SDW:
 
 https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/name_age_sdw.md
 
 ## Software Requirements Specification (SRS)
 
-**File:**
+File:
 
 `Part-A/analysis/name_age_srs.md`
 
-The **Software Requirements Specification (SRS)** defines what the `name_age` program must do.
+The Software Requirements Specification defines **what the `name_age` program must do**.
 
 Use it during Analyze and return to it whenever you need to verify required behavior.
 
@@ -67,7 +74,7 @@ The SRS includes information such as:
 - Sample input and output
 - Acceptance test cases
 
-For this assignment, treat the SRS as the primary Part A source for **what the program must do**.
+For this assignment, treat the SRS as the primary Part A technical source for required program behavior.
 
 Open the SRS:
 
@@ -75,15 +82,18 @@ https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/analysis/name_ag
 
 ## Software Design Document (SDD)
 
-**File:**
+File:
 
 `Part-A/design/name_age_sdd.md`
 
-The **Software Design Document (SDD)** describes the planned solution.
+The Software Design Document describes the **planned solution**.
 
-The SRS describes **what** is required. The SDD helps describe **how** the planned program will meet those requirements.
+A useful distinction is:
 
-Use the SDD with the flowchart and pseudocode during the Design phase.
+> **SRS = what is required**  
+> **SDD = how the planned solution is designed to meet the requirements**
+
+Use the SDD with the flowchart and pseudocode during Design.
 
 Open the SDD:
 
@@ -91,11 +101,11 @@ https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/design/name_age_
 
 ## Flowchart
 
-**File:**
+File:
 
 `Part-A/design/name_age.drawio`
 
-A **flowchart** represents a sequence visually.
+A flowchart represents a sequence visually.
 
 In this assignment, follow the diagram from Start to End and identify where the planned program:
 
@@ -105,21 +115,21 @@ In this assignment, follow the diagram from Start to End and identify where the 
 
 The course IDE includes Draw.io support so you can view the provided `.drawio` file in VS Code.
 
-Open the flowchart from your cloned repository in VS Code rather than editing the original course repository online.
+Open the flowchart from the **local clone of your personal repository**. Do not edit the public course template.
 
 ## Pseudocode
 
-**File:**
+File:
 
 `Part-A/design/name_age.pseudo`
 
-**Pseudocode** describes the algorithm as ordered steps without requiring valid Python syntax.
+Pseudocode describes the algorithm as ordered steps without requiring valid Python syntax.
 
 It is intended to help you understand the logic before you write code.
 
 During Construct, use the pseudocode as the primary step-by-step coding guide. Translate its ideas into Python using the concepts identified in the Construct instructions.
 
-Pseudocode is **not Python code**. Do not expect it to run in the Python interpreter.
+Pseudocode is not Python code. Do not expect it to run in the Python interpreter.
 
 Open the pseudocode:
 
@@ -127,31 +137,23 @@ https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/design/name_age.
 
 ## Source Code
 
-**File:**
+File:
 
 `Part-A/src/name_age.py`
 
 This is the Python source file you complete during Construct and test during the Test phase.
 
-The file contains provided structure plus specific `TODO:` lines for you to complete.
+The file contains provided structure plus specific `TODO:` lines for you to complete. The starter file deliberately contains some Python structures you have not studied yet. You are not expected to rewrite those structures.
 
 Follow the Construct README carefully:
 
 https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/src/README.md
 
-The starter file deliberately contains some Python structures you have not studied yet. You are not expected to rewrite those structures.
-
-Your task is to complete only the work identified by the current instructions.
-
 ## Test Cases
 
-A **test case** describes a set of conditions used to check a program.
+A test case describes conditions used to check a program.
 
-For this assignment, the SRS contains the shared **acceptance test cases**.
-
-An acceptance test checks whether software behaves according to a stated requirement or expected result.
-
-When reviewing an acceptance test, look for:
+For this assignment, the SRS contains the shared acceptance test cases. When reviewing an acceptance case, look for:
 
 - Input values
 - Expected output or behavior
@@ -162,13 +164,11 @@ You use one acceptance case by hand during Design and use the cases again during
 
 ## Automated Test File
 
-**File:**
+File:
 
 `Part-A/tests/test_name_age.py`
 
 This provided file can run the shared acceptance cases automatically.
-
-It is an example of **test code**: code that runs other code and checks its behavior.
 
 You have not studied Python testing yet, so:
 
@@ -181,13 +181,27 @@ Use the Test README for the current instructions:
 
 https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/tests/README.md
 
+## GitHub Actions Feedback
+
+When you push a changed `name_age.py`, the repository can run the **IT 140 Checks** workflow and its **Python program check**.
+
+That automated feedback can check:
+
+- Python syntax
+- The provided acceptance tests
+- Basic code style
+
+GitHub Actions feedback is **not a deliverable**, **not a grade**, and **not a Brightspace submission**.
+
+See [[Testing and Debugging]] for how it fits with manual testing, local tests, and the Instant Feedback Tool.
+
 ## IDE Features Reflection
 
-**File:**
+File:
 
 `Part-B/ide_features.md`
 
-This is the Part B deliverable.
+This is the Part B graded deliverable.
 
 You use it to describe three IDE features that you used or observed while completing Part A and explain how those features can make programming easier or more effective.
 
@@ -214,7 +228,7 @@ name_age.py
  │
  │ How is the plan implemented in Python?
  ▼
-Acceptance Tests
+Acceptance Tests / Feedback
    Does the result behave as required?
 ```
 
@@ -230,25 +244,17 @@ A useful habit is to ask which document should answer your question:
 | What step comes next while coding? | Pseudocode and Construct README |
 | What Python file do I edit? | `name_age.py` and Construct README |
 | What result should a test produce? | SRS acceptance test cases |
-| What should I submit? | D2L Guidelines and Rubric and repository README |
+| What should I submit? | D2L Guidelines and Rubric and the current root README |
 
-## Working Files, Reference Files, and Deliverables
+## Working Files, Reference Files, and Graded Deliverables
 
-These terms help explain why the repository contains more files than you submit.
+### Working/supporting file
 
-### Working File
+`name_age_sdw.md` supports your process. You edit it and the current repository instructions include it as an **ungraded supporting upload**.
 
-A working file supports your process.
+### Reference file
 
-For Module Two:
-
-- `name_age_sdw.md`
-
-You edit it, but it is not a grading deliverable.
-
-### Reference File
-
-A reference file provides information or a tool you use without changing it.
+Reference files provide information or tools you use without changing them unless a current instruction says otherwise.
 
 Examples include:
 
@@ -259,16 +265,14 @@ Examples include:
 - Test file
 - README files
 
-### Deliverable
+### Graded deliverable
 
-A deliverable is a file you complete for submission.
-
-For Module Two, the repository identifies:
+For Module Two, the two graded deliverables are:
 
 - `Part-A/src/name_age.py`
 - `Part-B/ide_features.md`
 
-Always confirm the current submission requirements in the **Module Two Assignment Guidelines and Rubric** in D2L Brightspace before submitting.
+Always confirm the current submission requirements in D2L Brightspace before submitting.
 
 ## Where to Go Next
 

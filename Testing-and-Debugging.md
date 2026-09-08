@@ -6,8 +6,7 @@ Testing and debugging are related, but they are not the same activity.
 
 **Debugging** is the process of finding and correcting the cause of a problem.
 
-> **Use the Test README for the required Module Two steps.**
-> This page explains the testing and debugging ideas you encounter during the assignment.
+> Use the Test README for the current Module Two steps. This page explains the testing and debugging ideas and the different feedback tools you encounter.
 
 Test-phase instructions:
 
@@ -19,9 +18,9 @@ Testing does not begin only after you finish writing the program.
 
 During Part A:
 
-- In **Design**, you follow a provided test case through the planned solution.
-- In **Construct**, you run the program after small changes.
-- In **Test**, you check the completed program against requirements and expected results.
+- In Design, you follow a provided acceptance case through the planned solution.
+- In Construct, you run the program after small changes.
+- In Test, you check the completed program against requirements and expected results.
 
 This progression helps you find problems closer to the point where they were introduced.
 
@@ -40,7 +39,7 @@ A failed test does not automatically tell you which line of code to change. It t
 
 ## Manual Testing
 
-**Manual testing** means you run the program yourself and enter test data.
+Manual testing means you run the program yourself and enter test data.
 
 For the `name_age` program, manual testing lets you observe:
 
@@ -54,33 +53,29 @@ Before using other feedback tools, make sure the program can run normally.
 
 ## Acceptance Tests
 
-An **acceptance test** checks whether software provides required behavior.
+An acceptance test checks whether software provides required behavior.
 
-The Module Two SRS contains the shared acceptance test cases for the `name_age` program.
-
-SRS:
+The Module Two SRS contains the shared acceptance test cases for the `name_age` program:
 
 https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/analysis/name_age_srs.md
 
-The cases include both typical and edge-case values.
+The cases include typical values and edge cases.
 
-When a test fails, compare the result with the corresponding acceptance case and requirement before changing code.
+When a test fails, compare the actual result with the corresponding acceptance case and requirement before changing code.
 
 ## Edge Cases
 
-An **edge case** uses an unusual, extreme, or boundary value that can reveal assumptions in a solution.
+An edge case uses an unusual, extreme, or boundary value that can reveal assumptions in a solution.
 
 The assignment asks you to identify provided edge cases during Analyze.
 
-You do not need to invent additional requirements for handling values that the SRS does not require.
-
 A useful rule is:
 
-> Test the behavior the requirements specify. Do not silently create new requirements while testing.
+> **Test the behavior the requirements specify. Do not silently create new requirements while testing.**
 
 ## Incremental Testing
 
-During Construct, the repository recommends changing a small amount and running the program again.
+During Construct, change a small amount and run the program again.
 
 This approach is useful because:
 
@@ -93,218 +88,110 @@ This does not prove the recent line is the only possible cause, but it narrows t
 
 ## The Instant Feedback Tool
 
-The Test README identifies the current **2-3 Instant Feedback Tool** in D2L Brightspace as the official course feedback method for this assignment.
+The current Test README identifies the **2-3 Instant Feedback Tool** in D2L Brightspace as the official course feedback method for this assignment.
 
 Use the current Test README and D2L instructions for:
 
 - Where to open the tool
-- How to provide your program
-- How to interpret course-specific feedback
-- Any current technical details
+- What file to provide
+- How to interpret its course-specific feedback
 
-Feedback from the tool does **not** submit your assignment for grading.
+Sense feedback does **not** submit your assignment for grading.
 
-Return to D2L Brightspace and follow the Module Two **What to Submit** instructions when your work is complete.
+## Optional Local Automated Tests
 
-## The Provided Automated Tests
-
-The repository also includes:
+The repository contains:
 
 `Part-A/tests/test_name_age.py`
 
-The local automated tests are optional.
+Running this file locally is optional. You have not studied Python testing yet and are not expected to understand or modify the test code.
 
-You have not studied Python testing yet, so you are not expected to understand or modify the test file.
+The local tests repeat the shared SRS acceptance cases.
 
-The test program:
+If a local test fails:
 
-1. Runs your `name_age.py` program with known input.
-2. Captures what your program produces.
-3. Compares the result with the expected result.
-4. Reports whether each acceptance test passed.
+1. Identify the failed test.
+2. Read the corresponding SRS acceptance case.
+3. Correct `name_age.py`.
+4. Do not modify `test_name_age.py` to force a pass.
 
-Use the current command in the Test README:
+## GitHub Actions: Python Program Check
 
-https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/tests/README.md
+When you **push a changed `name_age.py`** to your personal GitHub repository, GitHub Actions can run:
 
-Do not copy an older command from notes, screenshots, or another repository.
+> **IT 140 Checks → Python program check**
 
-## Reading Local Test Results
+The current check can provide feedback about:
 
-### `ok`
+- Python syntax
+- The provided acceptance tests
+- Basic code style
 
-When an individual automated test passes, its result ends with:
+To review it:
 
-```text
-... ok
-```
+1. Open your **personal** `it140-m2-assignment` repository on GitHub.
+2. Select **Actions**.
+3. Open the most recent **IT 140 Checks** run.
+4. Open **Python program check** and review its summary.
 
-That test's actual result matched what the test expected.
+If the syntax check fails, fix the syntax problem before expecting acceptance tests to run successfully.
 
-### `OK`
+If an acceptance test fails, use the failed case and the SRS to identify the behavior that needs correction.
 
-When the test runner reports:
+### What a Green Check Means
 
-```text
-OK
-```
+A green Python program check means the automated checks it ran passed.
 
-after running all provided tests, your program passed those local acceptance tests.
+It does **not** guarantee a particular grade, prove that every assignment requirement is satisfied, or submit anything to Brightspace.
 
-This does not guarantee a particular assignment grade. The grading rubric includes requirements beyond simply passing the local test cases.
+## How the Feedback Methods Differ
 
-### `FAIL`
+| Feedback method | Where it runs | Main purpose | Required for submission? |
+| --- | --- | --- | --- |
+| Manual testing | Your course IDE | Observe program behavior yourself | Follow current course instructions |
+| Local acceptance tests | Your course IDE | Optional repeatable checks against shared SRS cases | No |
+| GitHub Actions Python program check | GitHub after push | Automated syntax, acceptance-test, and basic style feedback | No |
+| Instant Feedback Tool | D2L Brightspace | Course-specific Sense feedback | Follow current Test README |
+| Brightspace assignment submission | D2L Brightspace | Submit work for grading | **Yes** |
 
-A result of:
+## Debugging Python Errors
 
-```text
-FAIL
-```
+When Python reports an error:
 
-means the test completed, but your program's behavior did not match the expected result.
+1. Read the last part of the error message.
+2. Identify the file and line involved.
+3. Look at the recent change near that location.
+4. Correct one problem at a time.
+5. Run the program again.
 
-A useful response is:
+Do not rewrite course-provided structures that the assignment does not ask you to change.
 
-1. Identify which test failed.
-2. Read the failure information.
-3. Find the matching acceptance test in the SRS.
-4. Identify the requirement being checked.
-5. Inspect the corresponding part of `name_age.py`.
-6. Correct one problem.
-7. Run the program again.
-8. Rerun the tests.
+## Syntax Problems Versus Logic Problems
 
-Do **not** edit the provided test to make your program appear to pass.
+A **syntax problem** means Python cannot correctly interpret the program structure.
 
-### `ERROR`
+A **logic problem** means the program runs but produces the wrong behavior or result.
 
-A result of:
+Different tools can help with each:
 
-```text
-ERROR
-```
+- VS Code/Pylance may identify some problems while you edit.
+- Ruff can identify basic code-quality issues.
+- Running the program exposes runtime and behavior problems.
+- Acceptance tests compare behavior with expected results.
+- GitHub Actions repeats automated checks after a push.
 
-means the automated test could not complete normally.
+No single tool proves the entire assignment is correct.
 
-This can happen for reasons different from an ordinary wrong answer.
+## If GitHub Actions Itself Seems Broken
 
-Follow the Test README's current troubleshooting checks before changing files.
+If the Python program check fails because of your program, use the feedback to revise your work.
 
-## Python Errors
+If the workflow appears unable to run because of a missing course file, workflow error, or repository problem that you did not cause, see [[Assignment Problems and Support]] and report the technical repository problem through GitHub Issues.
 
-A Python error can stop the program before it produces the required result.
+## Where to Go Next
 
-The exact message matters.
-
-Read the bottom portion of the error output and look for information such as:
-
-- The file involved
-- A line number
-- The type of error
-- A short explanation
-
-Then compare that location with the code you most recently changed.
-
-### Syntax Errors
-
-A **syntax error** means Python cannot interpret the code as valid Python syntax.
-
-Common beginner causes include:
-
-- Unmatched quotation marks
-- Unmatched parentheses
-- Incorrect indentation
-- Missing punctuation required by the statement
-- Typing a Python statement incorrectly
-
-Use the recent change, the error message, and VS Code indicators to locate the problem.
-
-### Runtime Errors
-
-A **runtime error** occurs after Python starts running the program.
-
-For example, a program may try to perform an operation using a value in a form that does not support that operation.
-
-Read the error information and compare the failed operation with the type of data your program is using.
-
-### Incorrect Output
-
-A program can run without a Python error and still be incorrect.
-
-Examples include:
-
-- Wrong calculation
-- Wrong value displayed
-- Missing required text
-- Extra text
-- Incorrect output format
-
-This is why testing must compare program behavior with the SRS rather than only checking that Python runs.
-
-## Use the Problems Panel Carefully
-
-VS Code can identify some issues in the **Problems** panel.
-
-It can help you locate syntax, formatting, or code-quality concerns, but it is not a replacement for the assignment requirements or program tests.
-
-When you see a problem:
-
-1. Read the message.
-2. Identify the file and line.
-3. Decide whether it relates to code you are allowed to change.
-4. Use the assignment instructions and relevant zyBooks material before making a change.
-
-The Module Two starter file contains provided structure that you should not rewrite merely because it is unfamiliar.
-
-## Debug One Problem at a Time
-
-When several things appear wrong, avoid changing many lines at once.
-
-Use this loop:
-
-> **Test → Find one problem → Correct it → Test again**
-
-This helps you learn which change affected the result.
-
-If the program becomes more confusing after several edits, use Git and GitHub history or the repository recovery instructions rather than randomly deleting files.
-
-See [[Git and GitHub During the Assignment]].
-
-## Do Not Debug by Changing the Requirement
-
-If your result does not match the SRS, do not change the expected result to fit your code.
-
-Return through the chain:
-
-> **Requirement → Design → Code → Test**
-
-The SRS tells you what is expected.
-
-The provided design helps show the planned solution.
-
-Your code should implement that plan.
-
-The tests check the result.
-
-## When to Ask for Help
-
-Ask for help when:
-
-- You cannot interpret an error after reviewing the relevant instructions.
-- You cannot get `name_age.py` to run.
-- A provided test reports an unexpected technical error.
-- A course-provided file appears missing or damaged.
-- You are unsure whether the problem is your code or the course environment.
-
-Before asking, collect:
-
-- What you were trying to do
-- What you expected
-- What happened
-- The exact error message or test result
-- The file and line involved, if shown
-- The troubleshooting steps you already tried
-
-Do not publicly post passwords, tokens, private information, or complete solutions to graded work.
-
-See [[Assignment Problems and Support]] for the correct support channel.
+- Test instructions: https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/tests/README.md
+- Assignment documents: [[Understanding the Assignment Documents]]
+- IDE help: [[Working in Your Course IDE]]
+- Git/GitHub workflow: [[Git and GitHub During the Assignment]]
+- Support: [[Assignment Problems and Support]]
