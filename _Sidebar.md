@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Understanding the SDLC]]
 - [[Understanding the Assignment Documents]]
+- [[Understanding the Name and Age Starter File]]
 - [[Working in Your Course IDE]]
 - [[Testing and Debugging]]
 - [[Git and GitHub During the Assignment]]
