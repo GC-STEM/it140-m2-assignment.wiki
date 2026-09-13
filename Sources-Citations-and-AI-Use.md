@@ -13,8 +13,8 @@ The Module Two Assignment Guidelines and Rubric in D2L Brightspace is the offici
 
 The current assignment guidance also links to:
 
-- SNHU Student Generative AI Guide: https://snhu.ink/StudentGenAIGuide
-- Shapiro Library Citation and AI guidance: https://snhu.ink/CitationAndAI
+* SNHU Student Generative AI Guide: https://snhu.ink/StudentGenAIGuide
+* Shapiro Library Citation and AI guidance: https://snhu.ink/CitationAndAI
 
 If those sources differ from an older example, follow the current SNHU and course guidance.
 
@@ -24,11 +24,11 @@ A source may need to be acknowledged when it contributed information, wording, c
 
 Examples identified in the Module Two repository include:
 
-- Documentation or websites
-- Code examples
-- IDE inline code suggestions
-- AI chats or coding agents
-- Other people or external resources that contributed to your solution
+* Documentation or websites
+* Code examples
+* IDE inline code suggestions
+* AI chats or coding agents
+* Other people or external resources that contributed to your solution
 
 Do not add a source merely because it exists.
 
@@ -38,14 +38,14 @@ Reference sources you actually used.
 
 The assignment provides materials such as:
 
-- SRS
-- SDD
-- Flowchart
-- Pseudocode
-- Starter code
-- README instructions
-- Tests
-- zyBooks references
+* SRS
+* SDD
+* Flowchart
+* Pseudocode
+* Starter code
+* README instructions
+* Tests
+* zyBooks references
 
 Follow the assignment instructions for how to use these provided materials.
 
@@ -83,8 +83,8 @@ https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-B/README.md
 
 Preferred documentation links provided by the assignment:
 
-- Visual Studio Code Documentation: https://code.visualstudio.com/docs
-- Editing Python in Visual Studio Code: https://code.visualstudio.com/docs/python/editing
+* Visual Studio Code Documentation: https://code.visualstudio.com/docs
+* Editing Python in Visual Studio Code: https://code.visualstudio.com/docs/python/editing
 
 If you use an outside source, the Part B instructions direct you to:
 
@@ -100,10 +100,10 @@ When you need to learn how a specific tool or language feature works, start with
 
 Examples for Module Two include:
 
-- Python documentation: https://docs.python.org/3.12/
-- Visual Studio Code documentation: https://code.visualstudio.com/docs
-- Git documentation: https://git-scm.com/doc
-- GitHub documentation: https://docs.github.com/
+* Python documentation: https://docs.python.org/3.12/
+* Visual Studio Code documentation: https://code.visualstudio.com/docs
+* Git documentation: https://git-scm.com/doc
+* GitHub documentation: https://docs.github.com/
 
 Official documentation can help you confirm terminology and behavior without replacing your own analysis or reflection.
 
@@ -119,11 +119,11 @@ The repository also identifies AI chats and coding agents as outside sources tha
 
 Depending on the current assignment rules, an AI tool may be useful for activities such as:
 
-- Explaining an error message
-- Explaining a programming term
-- Describing what an unfamiliar line of provided code does
-- Helping you identify which documentation to read
-- Explaining the difference between two technical concepts
+* Explaining an error message
+* Explaining a programming term
+* Describing what an unfamiliar line of provided code does
+* Helping you identify which documentation to read
+* Explaining the difference between two technical concepts
 
 You are still responsible for understanding your submitted work and making sure it meets the assignment requirements.
 
@@ -151,10 +151,10 @@ An IDE feature and an AI-generated answer are not automatically the same thing.
 
 For example:
 
-- Syntax highlighting is an IDE feature.
-- Markdown Preview is an IDE feature.
-- An integrated terminal is an IDE feature.
-- An AI chat response is generated assistance.
+* Syntax highlighting is an IDE feature.
+* Markdown Preview is an IDE feature.
+* An integrated terminal is an IDE feature.
+* An AI chat response is generated assistance.
 
 If you discuss AI-assisted functionality as one of your observed features, make sure it is permitted by the assignment and describe your own experience accurately. Follow the required acknowledgement guidance for AI use.
 
@@ -164,10 +164,10 @@ A citation should identify a source you actually used.
 
 Do not:
 
-- Add a source you did not consult.
-- Invent an author, title, date, URL, or publication.
-- Ask an AI tool to fabricate a reference.
-- Copy a citation without checking that it points to the source you used.
+* Add a source you did not consult.
+* Invent an author, title, date, URL, or publication.
+* Ask an AI tool to fabricate a reference.
+* Copy a citation without checking that it points to the source you used.
 
 If citation details are unclear, use the Shapiro Library guidance or ask your instructor.
 
@@ -175,8 +175,8 @@ If citation details are unclear, use the Shapiro Library guidance or ask your in
 
 The two assignment deliverables use different places for references:
 
-- **Part A `name_age.py`** — comment-based References section in the source file
-- **Part B `ide_features.md`** — Markdown `## References` section when outside sources were used
+* **Part A `name_age.py`** — comment-based References section in the source file
+* **Part B `ide_features.md`** — Markdown `## References` section when outside sources were used
 
 Follow the starter file and README for each deliverable rather than moving all citations to one location.
 
@@ -186,11 +186,11 @@ For assignment-specific questions about whether a source or AI use is permitted,
 
 For SNHU guidance:
 
-- Student Generative AI Guide: https://snhu.ink/StudentGenAIGuide
-- Citation and AI guidance: https://snhu.ink/CitationAndAI
+* Student Generative AI Guide: https://snhu.ink/StudentGenAIGuide
+* Citation and AI guidance: https://snhu.ink/CitationAndAI
 
 For assignment instructions:
 
-- Part A Construct: https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/src/README.md
-- Part B Reflection: https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-B/README.md
-- D2L Brightspace: https://learn.snhu.edu/
+* Part A Construct: https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/src/README.md
+* Part B Reflection: https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-B/README.md
+* D2L Brightspace: https://learn.snhu.edu/

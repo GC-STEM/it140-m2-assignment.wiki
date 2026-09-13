@@ -18,9 +18,9 @@ Testing does not begin only after you finish writing the program.
 
 During Part A:
 
-- In Design, you follow a provided acceptance case through the planned solution.
-- In Construct, you run the program after small changes.
-- In Test, you check the completed program against requirements and expected results.
+* In Design, you follow a provided acceptance case through the planned solution.
+* In Construct, you run the program after small changes.
+* In Test, you check the completed program against requirements and expected results.
 
 This progression helps you find problems closer to the point where they were introduced.
 
@@ -43,11 +43,11 @@ Manual testing means you run the program yourself and enter test data.
 
 For the `name_age` program, manual testing lets you observe:
 
-- The prompts
-- The values you type
-- Whether the program completes
-- The displayed result
-- Whether the output format matches the requirement
+* The prompts
+* The values you type
+* Whether the program completes
+* The displayed result
+* Whether the output format matches the requirement
 
 Before using other feedback tools, make sure the program can run normally.
 
@@ -92,9 +92,9 @@ The current Test README identifies the **2-3 Instant Feedback Tool** in D2L Brig
 
 Use the current Test README and D2L instructions for:
 
-- Where to open the tool
-- What file to provide
-- How to interpret its course-specific feedback
+* Where to open the tool
+* What file to provide
+* How to interpret its course-specific feedback
 
 Sense feedback does **not** submit your assignment for grading.
 
@@ -123,9 +123,9 @@ When you **push a changed `name_age.py`** to your personal GitHub repository, Gi
 
 The current check can provide feedback about:
 
-- Python syntax
-- The provided acceptance tests
-- Basic code style
+* Python syntax
+* The provided acceptance tests
+* Basic code style
 
 To review it:
 
@@ -174,11 +174,11 @@ A **logic problem** means the program runs but produces the wrong behavior or re
 
 Different tools can help with each:
 
-- VS Code/Pylance may identify some problems while you edit.
-- Ruff can identify basic code-quality issues.
-- Running the program exposes runtime and behavior problems.
-- Acceptance tests compare behavior with expected results.
-- GitHub Actions repeats automated checks after a push.
+* VS Code/Pylance may identify some problems while you edit.
+* Ruff can identify basic code-quality issues.
+* Running the program exposes runtime and behavior problems.
+* Acceptance tests compare behavior with expected results.
+* GitHub Actions repeats automated checks after a push.
 
 No single tool proves the entire assignment is correct.
 
@@ -190,8 +190,8 @@ If the workflow appears unable to run because of a missing course file, workflow
 
 ## Where to Go Next
 
-- Test instructions: https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/tests/README.md
-- Assignment documents: [[Understanding the Assignment Documents]]
-- IDE help: [[Working in Your Course IDE]]
-- Git/GitHub workflow: [[Git and GitHub During the Assignment]]
-- Support: [[Assignment Problems and Support]]
+* Test instructions: https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/tests/README.md
+* Assignment documents: [[Understanding the Assignment Documents]]
+* IDE help: [[Working in Your Course IDE]]
+* Git/GitHub workflow: [[Git and GitHub During the Assignment]]
+* Support: [[Assignment Problems and Support]]

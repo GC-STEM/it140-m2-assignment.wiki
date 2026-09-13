@@ -52,15 +52,15 @@ https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/analysis/name_ag
 
 During Analyze, you identify ideas such as:
 
-- The program's purpose
-- Inputs
-- Processing
-- Outputs
-- Functional requirements
-- Constraints
-- Expected results
-- Edge cases
-- Acceptance test cases
+* The program's purpose
+* Inputs
+* Processing
+* Outputs
+* Functional requirements
+* Constraints
+* Expected results
+* Edge cases
+* Acceptance test cases
 
 You record brief working notes in the Software Development Worksheet (SDW).
 
@@ -80,9 +80,9 @@ The Design phase focuses on **how the program is planned to meet the requirement
 
 The design has already been provided for this assignment. You review:
 
-- The Software Design Document (SDD)
-- The flowchart
-- The pseudocode
+* The Software Design Document (SDD)
+* The flowchart
+* The pseudocode
 
 Design-phase instructions:
 
@@ -92,9 +92,9 @@ https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/design/README.md
 
 The design artifacts present related information in different forms:
 
-- The SDD explains the planned solution in technical documentation.
-- The flowchart represents the sequence visually.
-- The pseudocode represents the sequence as written steps without requiring Python syntax.
+* The SDD explains the planned solution in technical documentation.
+* The flowchart represents the sequence visually.
+* The pseudocode represents the sequence as written steps without requiring Python syntax.
 
 You should be able to move among these views and recognize the same basic **Input → Processing → Output** plan.
 
@@ -125,12 +125,12 @@ The Test phase asks whether the completed program behaves as required.
 
 Testing may include:
 
-- Running the program yourself
-- Comparing actual output with expected behavior
-- Checking the SRS acceptance cases
-- Using the course Instant Feedback Tool
-- Optionally running the provided local automated tests
-- Reviewing the GitHub Actions **Python program check** after pushing your work
+* Running the program yourself
+* Comparing actual output with expected behavior
+* Checking the SRS acceptance cases
+* Using the course Instant Feedback Tool
+* Optionally running the provided local automated tests
+* Reviewing the GitHub Actions **Python program check** after pushing your work
 
 Test-phase instructions:
 
@@ -164,7 +164,7 @@ See [[Git and GitHub During the Assignment]] for the repository workflow.
 
 ## Where to Go Next
 
-- Assignment documents: [[Understanding the Assignment Documents]]
-- Course IDE: [[Working in Your Course IDE]]
-- Testing help: [[Testing and Debugging]]
-- Git/GitHub workflow: [[Git and GitHub During the Assignment]]
+* Assignment documents: [[Understanding the Assignment Documents]]
+* Course IDE: [[Working in Your Course IDE]]
+* Testing help: [[Testing and Debugging]]
+* Git/GitHub workflow: [[Git and GitHub During the Assignment]]

@@ -52,10 +52,10 @@ The repository includes `.vscode/extensions.json` recommendations. These help VS
 
 Important Python-related capabilities include:
 
-- **Pylance** — completion suggestions, parameter information, navigation, and language analysis
-- **Ruff** — code-quality and formatting feedback
-- **Python Debugger** — debugging support
-- **Python Environments** — environment identification and management support
+* **Pylance** — completion suggestions, parameter information, navigation, and language analysis
+* **Ruff** — code-quality and formatting feedback
+* **Python Debugger** — debugging support
+* **Python Environments** — environment identification and management support
 
 The course also uses extensions for Markdown, Draw.io, pseudocode, spelling, and supported document viewing.
 
@@ -67,13 +67,13 @@ The Explorer displays the files and folders in your open workspace.
 
 You can use it to move among:
 
-- README files
-- The SDW
-- SRS and SDD files
-- Flowchart and pseudocode
-- Python source code
-- Test files
-- The Part B reflection
+* README files
+* The SDW
+* SRS and SDD files
+* Flowchart and pseudocode
+* Python source code
+* Test files
+* The Part B reflection
 
 The Explorer helps you see that a software project can contain much more than one `.py` file.
 
@@ -95,10 +95,10 @@ The Editor is the main area where you read and modify files.
 
 VS Code changes what it displays based on the file type. For example:
 
-- `.py` files are Python source code.
-- `.md` files are Markdown text.
-- `.drawio` files can open as diagrams when the course extension is available.
-- `.pseudo` files contain course pseudocode.
+* `.py` files are Python source code.
+* `.md` files are Markdown text.
+* `.drawio` files can open as diagrams when the course extension is available.
+* `.pseudo` files contain course pseudocode.
 
 Part B asks you to notice IDE features that helped while you worked. The Editor is a good place to begin observing those features.
 
@@ -110,10 +110,10 @@ Markdown is plain text that can be displayed as formatted headings, lists, links
 
 Preview is useful because you can:
 
-- Read headings and lists more easily
-- Follow links
-- View formatted code blocks
-- See how your Part B reflection will render
+* Read headings and lists more easily
+* Follow links
+* View formatted code blocks
+* See how your Part B reflection will render
 
 For general Markdown help:
 
@@ -125,11 +125,11 @@ VS Code can display more than one editor at a time.
 
 For Module Two, side-by-side views can help you compare related information, such as:
 
-- SRS and SDW
-- SDD and flowchart
-- Pseudocode and `name_age.py`
-- Part B instructions and `ide_features.md`
-- Markdown source and Markdown Preview
+* SRS and SDW
+* SDD and flowchart
+* Pseudocode and `name_age.py`
+* Part B instructions and `ide_features.md`
+* Markdown source and Markdown Preview
 
 ## Integrated Terminal
 
@@ -137,11 +137,11 @@ The integrated terminal lets you run command-line tools without leaving VS Code.
 
 The assignment uses it for tasks such as:
 
-- Checking GitHub authentication
-- Working with your personal repository
-- Running Git commands
-- Running Python
-- Optionally running the provided automated tests
+* Checking GitHub authentication
+* Working with your personal repository
+* Running Git commands
+* Running Python
+* Optionally running the provided automated tests
 
 Open it from:
 
@@ -175,12 +175,12 @@ If Python reports an error, read the error message before changing code. See [[T
 
 VS Code and its Python support can help you read and work with code through features such as:
 
-- Syntax highlighting
-- Completion suggestions
-- Parameter information
-- Underlines and diagnostic messages
-- The Problems panel
-- Indentation guides
+* Syntax highlighting
+* Completion suggestions
+* Parameter information
+* Underlines and diagnostic messages
+* The Problems panel
+* Indentation guides
 
 These are development aids. They do not prove that a program is correct.
 
@@ -224,17 +224,17 @@ Part B asks you to identify three IDE features that helped make programming easi
 
 During Part A, notice features that help you:
 
-- Navigate files
-- Read technical documents
-- Understand code
-- Write code
-- Maintain indentation
-- Find errors or warnings
-- Run the program
-- Run commands
-- View diagrams
-- Test or debug
-- Organize project work
+* Navigate files
+* Read technical documents
+* Understand code
+* Write code
+* Maintain indentation
+* Find errors or warnings
+* Run the program
+* Run commands
+* View diagrams
+* Test or debug
+* Organize project work
 
 Part B instructions:
 
@@ -244,10 +244,10 @@ https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-B/README.md
 
 First identify whether the problem is:
 
-- A Module Two assignment/repository problem
-- A Git or GitHub workflow problem
-- A Python program problem
-- A course IDE setup/configuration problem
+* A Module Two assignment/repository problem
+* A Git or GitHub workflow problem
+* A Python program problem
+* A course IDE setup/configuration problem
 
 For setup or configuration problems, return to:
 

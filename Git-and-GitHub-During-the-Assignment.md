@@ -20,11 +20,11 @@ Git records changes to project files in a local repository.
 
 During this assignment:
 
-- You edit files in the local clone on your CVD or supported local computer.
-- Git can record versions of those files.
-- GitHub can store the commits you push.
-- GitHub Actions can provide automated technical feedback.
-- D2L Brightspace remains the assignment submission and grading system.
+* You edit files in the local clone on your CVD or supported local computer.
+* Git can record versions of those files.
+* GitHub can store the commits you push.
+* GitHub Actions can provide automated technical feedback.
+* D2L Brightspace remains the assignment submission and grading system.
 
 For the course-wide introduction to Git and GitHub, see:
 
@@ -66,9 +66,9 @@ You create the personal `it140-m2-assignment` repository only once.
 
 When you return later:
 
-- If the local clone exists on the device, open it.
-- If your personal GitHub repository exists but the device does not have a local clone, clone the **existing personal repository**.
-- Do not create a new repository from the public course template simply because you changed devices.
+* If the local clone exists on the device, open it.
+* If your personal GitHub repository exists but the device does not have a local clone, clone the **existing personal repository**.
+* Do not create a new repository from the public course template simply because you changed devices.
 
 The root README contains current recovery and existing-repository guidance.
 
@@ -106,11 +106,11 @@ The root README uses `git status` throughout the workflow.
 
 `git status` helps you see whether files are:
 
-- Modified
-- Staged for a commit
-- Untracked
-- Already committed
-- Ahead of or behind the remote repository
+* Modified
+* Staged for a commit
+* Untracked
+* Already committed
+* Ahead of or behind the remote repository
 
 Read the output before running more Git commands.
 
@@ -168,10 +168,10 @@ Do not immediately delete your local folder or GitHub repository.
 
 The current root README contains recovery guidance under **Get Help and Support**, including situations where:
 
-- Your personal repository and local clone already exist
-- Your personal GitHub repository exists but the current device has no local clone
-- The local copy is damaged or confusing
-- You intentionally want to start over while preserving existing work
+* Your personal repository and local clone already exist
+* Your personal GitHub repository exists but the current device has no local clone
+* The local copy is damaged or confusing
+* You intentionally want to start over while preserving existing work
 
 Use the current section here rather than an old bookmarked recovery anchor:
 

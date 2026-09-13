@@ -14,9 +14,9 @@ https://github.com/GC-STEM/it140-m2-assignment
 
 Student work for this assignment is limited to three files:
 
-- `Part-A/name_age_sdw.md` — Software Development Worksheet working notes
-- `Part-A/src/name_age.py` — Part A Python program
-- `Part-B/ide_features.md` — Part B IDE Features Reflection
+* `Part-A/name_age_sdw.md` — Software Development Worksheet working notes
+* `Part-A/src/name_age.py` — Part A Python program
+* `Part-B/ide_features.md` — Part B IDE Features Reflection
 
 The current repository submission workflow distinguishes them this way:
 
@@ -38,13 +38,13 @@ The Software Development Worksheet is where you record short notes during Analyz
 
 It helps you:
 
-- Summarize the program's purpose
-- Identify Input → Processing → Output
-- Put selected requirements into your own words
-- Identify constraints and edge cases
-- Connect requirements to the provided design
-- Follow a test case through the planned solution
-- Record questions or unclear information
+* Summarize the program's purpose
+* Identify Input → Processing → Output
+* Put selected requirements into your own words
+* Identify constraints and edge cases
+* Connect requirements to the provided design
+* Follow a test case through the planned solution
+* Record questions or unclear information
 
 The SDW is meant to support your thinking. It does not need to read like a polished report.
 
@@ -66,13 +66,13 @@ Use it during Analyze and return to it whenever you need to verify required beha
 
 The SRS includes information such as:
 
-- General program description
-- Functional requirements
-- Nonfunctional requirements
-- Technology constraints
-- Quality constraints
-- Sample input and output
-- Acceptance test cases
+* General program description
+* Functional requirements
+* Nonfunctional requirements
+* Technology constraints
+* Quality constraints
+* Sample input and output
+* Acceptance test cases
 
 For this assignment, treat the SRS as the primary Part A technical source for required program behavior.
 
@@ -109,9 +109,9 @@ A flowchart represents a sequence visually.
 
 In this assignment, follow the diagram from Start to End and identify where the planned program:
 
-- Receives or obtains input
-- Processes data
-- Produces output
+* Receives or obtains input
+* Processes data
+* Produces output
 
 The course IDE includes Draw.io support so you can view the provided `.drawio` file in VS Code.
 
@@ -155,10 +155,10 @@ A test case describes conditions used to check a program.
 
 For this assignment, the SRS contains the shared acceptance test cases. When reviewing an acceptance case, look for:
 
-- Input values
-- Expected output or behavior
-- The requirement being checked
-- Whether the case represents typical or unusual input
+* Input values
+* Expected output or behavior
+* The requirement being checked
+* Whether the case represents typical or unusual input
 
 You use one acceptance case by hand during Design and use the cases again during Test.
 
@@ -172,10 +172,10 @@ This provided file can run the shared acceptance cases automatically.
 
 You have not studied Python testing yet, so:
 
-- You are not expected to understand every line.
-- You are not expected to modify it.
-- Running it locally is optional.
-- A failing test should normally lead you back to `name_age.py`, not to editing the test.
+* You are not expected to understand every line.
+* You are not expected to modify it.
+* Running it locally is optional.
+* A failing test should normally lead you back to `name_age.py`, not to editing the test.
 
 Use the Test README for the current instructions:
 
@@ -187,9 +187,9 @@ When you push a changed `name_age.py`, the repository can run the **IT 140 Check
 
 That automated feedback can check:
 
-- Python syntax
-- The provided acceptance tests
-- Basic code style
+* Python syntax
+* The provided acceptance tests
+* Basic code style
 
 GitHub Actions feedback is **not a deliverable**, **not a grade**, and **not a Brightspace submission**.
 
@@ -258,26 +258,26 @@ Reference files provide information or tools you use without changing them unles
 
 Examples include:
 
-- SRS
-- SDD
-- Flowchart
-- Pseudocode
-- Test file
-- README files
+* SRS
+* SDD
+* Flowchart
+* Pseudocode
+* Test file
+* README files
 
 ### Graded deliverable
 
 For Module Two, the two graded deliverables are:
 
-- `Part-A/src/name_age.py`
-- `Part-B/ide_features.md`
+* `Part-A/src/name_age.py`
+* `Part-B/ide_features.md`
 
 Always confirm the current submission requirements in D2L Brightspace before submitting.
 
 ## Where to Go Next
 
-- SDLC overview: [[Understanding the SDLC]]
-- Part A instructions: https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/README.md
-- Part B instructions: https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-B/README.md
-- IDE help: [[Working in Your Course IDE]]
-- Testing help: [[Testing and Debugging]]
+* SDLC overview: [[Understanding the SDLC]]
+* Part A instructions: https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/README.md
+* Part B instructions: https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-B/README.md
+* IDE help: [[Working in Your Course IDE]]
+* Testing help: [[Testing and Debugging]]

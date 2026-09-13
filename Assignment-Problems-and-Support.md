@@ -39,10 +39,10 @@ https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/analysis/name_ag
 
 Compare:
 
-- The input you used
-- The expected result
-- The actual result
-- The requirement being checked
+* The input you used
+* The expected result
+* The actual result
+* The requirement being checked
 
 Then correct the code that implements that behavior.
 
@@ -54,10 +54,10 @@ https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/tests/README.md
 
 If a local test fails:
 
-- Identify which test failed.
-- Read the corresponding acceptance case in the SRS.
-- Correct `name_age.py`.
-- Do not edit `test_name_age.py` to force a pass.
+* Identify which test failed.
+* Read the corresponding acceptance case in the SRS.
+* Correct `name_age.py`.
+* Do not edit `test_name_age.py` to force a pass.
 
 The local tests are optional and supplement the course feedback process.
 
@@ -110,13 +110,13 @@ https://github.com/GC-STEM/it140-m2-assignment
 
 Common questions include:
 
-- Am I signed into the correct GitHub account?
-- Am I in the local clone of my personal repository?
-- Does `git status` show my expected changes?
-- Did the commit succeed?
-- Did the push succeed?
-- Am I looking at my personal repository rather than the public course template?
-- Did I accidentally use Fork or Use this template instead of the supported README workflow?
+* Am I signed into the correct GitHub account?
+* Am I in the local clone of my personal repository?
+* Does `git status` show my expected changes?
+* Did the commit succeed?
+* Did the push succeed?
+* Am I looking at my personal repository rather than the public course template?
+* Did I accidentally use Fork or Use this template instead of the supported README workflow?
 
 See [[Git and GitHub During the Assignment]] for the concepts behind the workflow.
 
@@ -152,12 +152,12 @@ https://github.com/GC-STEM/it140-m1-setup-tasks/wiki/Setup-Problems-and-Support
 
 Examples include:
 
-- VS Code will not start
-- Python is unavailable
-- Git or GitHub CLI is missing
-- A course extension is missing across course repositories
-- The CVD is not configured
-- A local course IDE no longer verifies correctly
+* VS Code will not start
+* Python is unavailable
+* Git or GitHub CLI is missing
+* A course extension is missing across course repositories
+* The CVD is not configured
+* A local course IDE no longer verifies correctly
 
 If a supported local environment is blocking your coursework, the CVD remains the course reference environment.
 
@@ -182,15 +182,15 @@ GitHub Issues, Discussions, and Actions are not the grading system.
 
 Questions about the following belong with your instructor:
 
-- Rubric interpretation
-- Grades
-- Instructor feedback
-- Deadlines
-- Late work
-- Resubmissions
-- Accommodations
-- Academic-policy questions
-- What must be submitted
+* Rubric interpretation
+* Grades
+* Instructor feedback
+* Deadlines
+* Late work
+* Resubmissions
+* Accommodations
+* Academic-policy questions
+* What must be submitted
 
 ## Ask a Repository Question
 
@@ -212,25 +212,25 @@ Use Module Two [GitHub Issues](https://github.com/GC-STEM/it140-m2-assignment/is
 
 Useful examples include:
 
-- Broken link
-- Missing provided file
-- Incorrect repository path
-- Starter file problem
-- Provided test problem
-- GitHub Actions/workflow problem
-- Course-provided command that fails in a supported environment
+* Broken link
+* Missing provided file
+* Incorrect repository path
+* Starter file problem
+* Provided test problem
+* GitHub Actions/workflow problem
+* Course-provided command that fails in a supported environment
 
 Before reporting, collect:
 
-- CVD, Windows, macOS, or Linux
-- README section or step
-- File path
-- Exact command, if applicable
-- What you expected
-- What happened
-- Complete error message or Actions summary
-- Troubleshooting already attempted
-- Screenshot when useful
+* CVD, Windows, macOS, or Linux
+* README section or step
+* File path
+* Exact command, if applicable
+* What you expected
+* What happened
+* Complete error message or Actions summary
+* Troubleshooting already attempted
+* Screenshot when useful
 
 ## Protect Your Private Information
 
@@ -238,14 +238,14 @@ Before posting a screenshot, command output, error message, log, or Actions outp
 
 Do not post:
 
-- Passwords
-- Authentication or verification codes
-- GitHub personal access tokens
-- Recovery codes
-- Student identification numbers
-- Private contact information
-- Other credentials or secrets
-- Complete solutions to graded assignments
+* Passwords
+* Authentication or verification codes
+* GitHub personal access tokens
+* Recovery codes
+* Student identification numbers
+* Private contact information
+* Other credentials or secrets
+* Complete solutions to graded assignments
 
 If you are unsure whether something is safe to share, ask your instructor first.
 
@@ -255,11 +255,11 @@ An AI assistant can help explain an error message or describe a technical concep
 
 For more useful help, provide information such as:
 
-- The exact error
-- The relevant small code section
-- What you expected
-- What happened
-- What you already tried
+* The exact error
+* The relevant small code section
+* What you expected
+* What happened
+* What you already tried
 
 Do not ask an AI tool to replace work the assignment specifically requires you to complete in your own words.
 
@@ -269,9 +269,9 @@ See [[Sources, Citations, and AI Use]].
 
 ## Support Links
 
-- Module Two repository: https://github.com/GC-STEM/it140-m2-assignment
-- Module Two Issues: https://github.com/GC-STEM/it140-m2-assignment/issues
-- Module Two Discussions: https://github.com/GC-STEM/it140-m2-assignment/discussions
-- Module One Setup Problems and Support: https://github.com/GC-STEM/it140-m1-setup-tasks/wiki/Setup-Problems-and-Support
-- Main IT 140 repository: https://github.com/GC-STEM/it140
-- D2L Brightspace: https://learn.snhu.edu/
+* Module Two repository: https://github.com/GC-STEM/it140-m2-assignment
+* Module Two Issues: https://github.com/GC-STEM/it140-m2-assignment/issues
+* Module Two Discussions: https://github.com/GC-STEM/it140-m2-assignment/discussions
+* Module One Setup Problems and Support: https://github.com/GC-STEM/it140-m1-setup-tasks/wiki/Setup-Problems-and-Support
+* Main IT 140 repository: https://github.com/GC-STEM/it140
+* D2L Brightspace: https://learn.snhu.edu/
