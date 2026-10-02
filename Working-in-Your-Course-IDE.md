@@ -190,7 +190,7 @@ If you accept an outside or AI-assisted code suggestion that contributes to your
 
 The Design phase includes:
 
-`Part-A/design/name_age.drawio`
+`Part-A/design/2-3_flowchart.drawio`
 
 The course IDE includes Draw.io support so the diagram can be viewed in VS Code and compared with the SDD and pseudocode.
 

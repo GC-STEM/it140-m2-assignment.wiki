@@ -14,7 +14,7 @@ https://github.com/GC-STEM/it140-m2-assignment
 
 Student work for this assignment is limited to three files:
 
-* `Part-A/name_age_sdw.md` — Software Development Worksheet working notes
+* `Part-A/2-3_worksheet.md` — Software Development Worksheet working notes
 * `Part-A/src/name_age.py` — Part A Python program
 * `Part-B/ide_features.md` — Part B IDE Features Reflection
 
@@ -24,7 +24,7 @@ The current repository submission workflow distinguishes them this way:
 | --- | --- | --- |
 | `Part-A/src/name_age.py` | Part A Python program | **Graded** |
 | `Part-B/ide_features.md` | Part B IDE Features Reflection | **Graded** |
-| `Part-A/name_age_sdw.md` | Analysis/design working notes | **Ungraded supporting file included in the submission** |
+| `Part-A/2-3_worksheet.md` | Analysis/design working notes | **Ungraded supporting file included in the submission** |
 
 Always confirm the current D2L Brightspace Guidelines and Rubric and the root README before submitting. D2L remains authoritative for the actual assignment submission.
 
@@ -32,7 +32,7 @@ Always confirm the current D2L Brightspace Guidelines and Rubric and the root RE
 
 File:
 
-`Part-A/name_age_sdw.md`
+`Part-A/2-3_worksheet.md`
 
 The Software Development Worksheet is where you record short notes during Analyze and Design.
 
@@ -52,13 +52,13 @@ The SDW is **not graded as a separate deliverable**, but the current repository 
 
 Open the SDW:
 
-https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/name_age_sdw.md
+https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/2-3_worksheet.md
 
 ## Software Requirements Specification (SRS)
 
 File:
 
-`Part-A/analysis/name_age_srs.md`
+`Part-A/analysis/2-3_requirements.md`
 
 The Software Requirements Specification defines **what the `name_age` program must do**.
 
@@ -78,32 +78,32 @@ For this assignment, treat the SRS as the primary Part A technical source for re
 
 Open the SRS:
 
-https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/analysis/name_age_srs.md
+https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/analysis/2-3_requirements.md
 
 ## Software Design Document (SDD)
 
 File:
 
-`Part-A/design/name_age_sdd.md`
+`Part-A/design/2-3_design.md`
 
 The Software Design Document describes the **planned solution**.
 
 A useful distinction is:
 
-> **SRS = what is required**  
+> **SRS = what is required**
 > **SDD = how the planned solution is designed to meet the requirements**
 
 Use the SDD with the flowchart and pseudocode during Design.
 
 Open the SDD:
 
-https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/design/name_age_sdd.md
+https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/design/2-3_design.md
 
 ## Flowchart
 
 File:
 
-`Part-A/design/name_age.drawio`
+`Part-A/design/2-3_flowchart.drawio`
 
 A flowchart represents a sequence visually.
 
@@ -121,7 +121,7 @@ Open the flowchart from the **local clone of your personal repository**. Do not 
 
 File:
 
-`Part-A/design/name_age.pseudo`
+`Part-A/design/2-3_pseudocode.pseudo`
 
 Pseudocode describes the algorithm as ordered steps without requiring valid Python syntax.
 
@@ -133,7 +133,7 @@ Pseudocode is not Python code. Do not expect it to run in the Python interpreter
 
 Open the pseudocode:
 
-https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/design/name_age.pseudo
+https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/design/2-3_pseudocode.pseudo
 
 ## Source Code
 
@@ -250,7 +250,7 @@ A useful habit is to ask which document should answer your question:
 
 ### Working/supporting file
 
-`name_age_sdw.md` supports your process. You edit it and the current repository instructions include it as an **ungraded supporting upload**.
+`2-3_worksheet.md` supports your process. You edit it and the current repository instructions include it as an **ungraded supporting upload**.
 
 ### Reference file
 

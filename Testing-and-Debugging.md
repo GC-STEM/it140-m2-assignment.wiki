@@ -57,7 +57,7 @@ An acceptance test checks whether software provides required behavior.
 
 The Module Two SRS contains the shared acceptance test cases for the `name_age` program:
 
-https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/analysis/name_age_srs.md
+https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/analysis/2-3_requirements.md
 
 The cases include typical values and edge cases.
 

@@ -16,9 +16,9 @@ Before using this wiki:
 
 The assignment repository guides you through:
 
-> **Part A:** Analyze → Design → Construct → Test  
-> **Part B:** IDE Features Reflection  
-> **Save:** Commit and push your work to your personal GitHub repository  
+> **Part A:** Analyze → Design → Construct → Test
+> **Part B:** IDE Features Reflection
+> **Save:** Commit and push your work to your personal GitHub repository
 > **Submit:** D2L Brightspace
 
 GitHub is used to develop, back up, and automatically check parts of your work. Assignment submission, grading, and instructor feedback remain in D2L Brightspace.
@@ -61,7 +61,7 @@ https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/README.md
 Files you edit in Part A include:
 
 * `Part-A/src/name_age.py` — **graded programming deliverable**
-* `Part-A/name_age_sdw.md` — **ungraded supporting file** used for analysis/design notes and included in the current repository submission instructions
+* `Part-A/2-3_worksheet.md` — **ungraded supporting file** used for analysis/design notes and included in the current repository submission instructions
 
 The SRS, SDD, flowchart, pseudocode, and test files are provided reference/support materials unless a current instruction says otherwise.
 
@@ -84,7 +84,7 @@ The reflection should describe your own experience with the IDE. The repository 
 The current repository README identifies:
 
 * Two **graded** files: `name_age.py` and `ide_features.md`
-* One **ungraded supporting** file: `name_age_sdw.md`
+* One **ungraded supporting** file: `2-3_worksheet.md`
 
 Always confirm the current D2L Brightspace instructions before submitting. D2L remains authoritative for the actual assignment submission.
 

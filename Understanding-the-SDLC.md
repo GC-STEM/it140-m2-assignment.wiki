@@ -31,7 +31,7 @@ The repository separates the phases into folders and documents so you can see ho
 
 ```text
 Part-A/
-├── name_age_sdw.md
+├── 2-3_worksheet.md
 ├── analysis/
 ├── design/
 ├── src/
@@ -48,7 +48,7 @@ The Analyze phase focuses on **what the program must do**.
 
 Your primary technical source is the provided Software Requirements Specification (SRS):
 
-https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/analysis/name_age_srs.md
+https://github.com/GC-STEM/it140-m2-assignment/blob/main/Part-A/analysis/2-3_requirements.md
 
 During Analyze, you identify ideas such as:
 
@@ -100,7 +100,7 @@ You should be able to move among these views and recognize the same basic **Inpu
 
 A useful distinction is:
 
-> **SRS = what the program must do**  
+> **SRS = what the program must do**
 > **SDD, flowchart, and pseudocode = how the program is planned to do it**
 
 ## Construct
@@ -142,7 +142,7 @@ See [[Testing and Debugging]] for more detail.
 
 ## The SDW Is a Working File and an Ungraded Supporting Upload
 
-`Part-A/name_age_sdw.md` supports your thinking during Analyze and Design. It is **not one of the two graded deliverables**.
+`Part-A/2-3_worksheet.md` supports your thinking during Analyze and Design. It is **not one of the two graded deliverables**.
 
 However, the current repository submission instructions include the SDW as an **ungraded supporting file** in the Brightspace submission along with the two graded files.
 
